@@ -1,6 +1,6 @@
-/**
- * @file	main.cpp
- * @brief	主函数
+﻿/**
+ * @file    main.cpp
+ * @brief   主函数
  */
 
 int main(int argc, char *argv[])

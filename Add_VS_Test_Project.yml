@@ -15,5 +15,3 @@ jobs:
         uses: gendloop/add-vs-test-project@v1.0.5
         with:
           token: ${{ github.token }}
-
-

@@ -1,7 +1,7 @@
-#pragma once
+﻿#pragma once
 /**
- * @file	pch.h
- * @brief	预编绎头
+ * @file    pch.h
+ * @brief   预编译头
  */
 
 // c++
